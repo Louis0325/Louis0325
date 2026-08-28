@@ -2,7 +2,7 @@
 
   <!-- Header Banner -->
   <a href="https://jiaoyue.gay">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_list=58a6ff,8a2be2&height=200&section=header&text=Hi%20there,%20I'm%20Louis%20(焦月)%20🐾&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_list=58a6ff,8a2be2&height=200&section=header&text=Hi%20there,%20I'm%20jiaoyue%20(焦月)%20🐾&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" width="100%" />
   </a>
 
   <!-- Quick Action Badges -->
