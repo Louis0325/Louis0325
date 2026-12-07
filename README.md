@@ -98,7 +98,7 @@
   <a href="https://x.com/xingxing1443469"><img src="https://img.shields.io/badge/X_(Twitter)-@xingxing1443469-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
   <a href="https://www.instagram.com/louis1234433"><img src="https://img.shields.io/badge/Instagram-@louis1234433-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://space.bilibili.com/1352630702"><img src="https://img.shields.io/badge/Bilibili-焦月%20Jiao%20Yue-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
-  <a href="mailto:jiaoyue0325@jiaoyue.org"><img src="https://img.shields.io/badge/Email-jiaoyue0325@jiaoyue.org-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:jiaoyue0325@jiaoyue.org"><img src="https://img.shields.io/badge/Email-jiaoyue0325%40jiaoyue.org-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
