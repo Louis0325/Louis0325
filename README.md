@@ -1,20 +1,20 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <a href="https://jiaoyue.gay">
+  <a href="https://jiaoyue.org">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_list=58a6ff,8a2be2&height=200&section=header&text=Hi%20there,%20I'm%20jiaoyue%20(焦月)%20🐾&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" width="100%" />
   </a>
 
   <!-- Quick Action Badges -->
   <p align="center">
-    <a href="https://jiaoyue.gay/"><img src="https://img.shields.io/badge/Website-jiaoyue.gay-58a6ff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
-    <a href="https://jiaoyue.gay/discord"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+    <a href="https://jiaoyue.org/"><img src="https://img.shields.io/badge/Website-jiaoyue.org-58a6ff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
+    <a href="https://jiaoyue.org/discord"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
     <a href="https://www.youtube.com/channel/UCfn_S3F7gIG9-komcsLMPLA"><img src="https://img.shields.io/badge/YouTube-焦月%20Jiao%20Yue-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-    <a href="mailto:jiaoyue0325@jiaoyue.gay"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:jiaoyue0325@jiaoyue.org"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
   <!-- Typing Animation -->
-  <a href="https://jiaoyue.gay">
+  <a href="https://jiaoyue.org">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=%E5%8F%B0%E7%81%A3+Furry+%E5%89%B5%E4%BD%9C%E8%80%85+%26+%E9%96%8B%E7%99%BC%E8%80%85;Frontend+%26+Discord+Bot+Developer;Creating+cool+things+with+passion;%E8%AE%93%E5%89%B5%E6%84%8F%E7%85%A7%E4%BA%AE%E7%B6%B2%E8%B7%AF%E7%9A%84%E6%AF%8F%E4%B8%80%E5%80%8B%E8%A7%92%E8%90%BD+%E2%9C%A8" alt="Typing SVG" />
   </a>
 
@@ -28,7 +28,7 @@
 - 💻 **技術領域**：前端網頁開發 (Web Frontend)、Discord 機器人 (Bots)、自動化工具與腳本
 - 🎨 **興趣創作**：數位電繪插畫、YouTube 影片創作、小米手錶錶盤與小元件客製
 - 🎂 **生日**：03 月 25 日
-- 💬 **常駐社群**：歡迎加入 [焦月的小窩 Discord 伺服器](https://jiaoyue.gay/discord) 一起交流！
+- 💬 **常駐社群**：歡迎加入 [焦月的小窩 Discord 伺服器](https://jiaoyue.org/discord) 一起交流！
 - ⚡ **座右銘**：*讓創意照亮網路的每一個角落* ✨
 
 ---
@@ -68,7 +68,7 @@
 
 | 專案名稱 | 簡介 | 關鍵技術 |
 | :--- | :--- | :--- |
-| 🌐 **[jiaoyue.gay-web](https://github.com/Louis0325/jiaoyue.gay-web)** | 焦月官方個人品牌網站，支援 5 國語言、動態主題切換與 SEO 結構化資料 | HTML5, Tailwind CSS, JS, i18n |
+| 🌐 **[jiaoyue.org-web](https://github.com/Louis0325/jiaoyue.org-web)** | 焦月官方個人品牌網站，支援 5 國語言、動態主題切換與 SEO 結構化資料 | HTML5, Tailwind CSS, JS, i18n |
 | 🤖 **[discord-translatebot](https://github.com/Louis0325/discord-translatebot)** | Discord 即時多國語言翻譯機器人，支援多頻道自動語言辨識與翻譯 | Node.js, Discord.js, Translation API |
 | 📱 **[QR-code-app](https://github.com/Louis0325/QR-code-app)** | Python 桌面端 QR Code 生成與自訂工具 | Python, PyInstaller |
 | ⌚ **[Xiaomi-watch-Watch-face-gadget](https://github.com/Louis0325/Xiaomi-watch-Watch-face-gadget)** | 小米手錶自訂錶盤與實用小元件開發 | Watchface Mod, Binary Resource |
@@ -92,13 +92,13 @@
 ### 🌐 關注與聯絡我 (Connect with Me)
 
 <p align="center">
-  <a href="https://jiaoyue.gay/"><img src="https://img.shields.io/badge/Official_Website-jiaoyue.gay-58a6ff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <a href="https://jiaoyue.gay/discord"><img src="https://img.shields.io/badge/Discord_Server-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://jiaoyue.org/"><img src="https://img.shields.io/badge/Official_Website-jiaoyue.org-58a6ff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="https://jiaoyue.org/discord"><img src="https://img.shields.io/badge/Discord_Server-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://www.youtube.com/channel/UCfn_S3F7gIG9-komcsLMPLA"><img src="https://img.shields.io/badge/YouTube-@焦月%20Jiao%20Yue-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://x.com/xingxing1443469"><img src="https://img.shields.io/badge/X_(Twitter)-@xingxing1443469-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
   <a href="https://www.instagram.com/louis1234433"><img src="https://img.shields.io/badge/Instagram-@louis1234433-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://space.bilibili.com/1352630702"><img src="https://img.shields.io/badge/Bilibili-焦月%20Jiao%20Yue-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
-  <a href="mailto:jiaoyue0325@jiaoyue.gay"><img src="https://img.shields.io/badge/Email-jiaoyue0325@jiaoyue.gay-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:jiaoyue0325@jiaoyue.org"><img src="https://img.shields.io/badge/Email-jiaoyue0325@jiaoyue.org-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
